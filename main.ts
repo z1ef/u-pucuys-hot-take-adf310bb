@@ -1,7 +1,7 @@
 // Hot Take — make.fun bounty u-pucuys-hot-take-adf310bb
 // Writes one unhedged sentence (1-199 characters) to
 // $MAKEFUN_OUTPUT_DIR/entry.txt ("/output" in the grader's container).
-// Deterministic: no input, no network, no randomness, no model call.
+// Deterministic: fixed string only — no input, no network, no randomness, no model call.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
